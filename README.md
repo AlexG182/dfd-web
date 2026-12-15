@@ -6,7 +6,9 @@ tabletas) y abre y guarda los mismos archivos `.dfd` del programa original.
 
 ## Usarlo
 
-Abra **`DFD web.html`** con doble clic. Es un único archivo, sin instalación y sin internet.
+En línea: **https://alexg182.github.io/dfd-web/**
+
+Sin internet: abra **`DFD web.html`** con doble clic. Es un único archivo, sin instalación.
 
 - Editor visual: insertar, editar, cortar, copiar, pegar, deshacer y rehacer.
 - Ejecución con consola, lecturas en línea y mensajes de error que señalan el objeto.
@@ -26,10 +28,14 @@ Requiere Node.js 20 o superior.
 
 ```
 npm install
-npm run dev        # servidor de desarrollo
+npm run dev        # servidor de desarrollo (abre /app.html)
 npm test           # pruebas del formato y del intérprete
-npm run build      # genera dist/index.html (archivo único)
+npm run build      # compila y actualiza index.html y DFD web.html
 ```
+
+`index.html` y `DFD web.html` son la app compilada en un solo archivo: no se editan a mano.
+El código fuente de la página está en `app.html` y `src/`. GitHub Pages publica `index.html`
+desde la rama `main`, así que después de `npm run build` basta con hacer commit y push.
 
 Estructura:
 

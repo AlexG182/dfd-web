@@ -7,4 +7,8 @@ import { viteSingleFile } from 'vite-plugin-singlefile';
 export default defineConfig({
   base: './',
   plugins: [react(), viteSingleFile()],
+  // La página de desarrollo es app.html; index.html es la app ya compilada
+  // (la que publica GitHub Pages desde la raíz del repositorio).
+  build: { rollupOptions: { input: 'app.html' } },
+  server: { open: '/app.html' },
 });
